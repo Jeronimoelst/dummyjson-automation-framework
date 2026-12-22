@@ -1,8 +1,10 @@
 from utils.api_client import put_request
+import pytest
 
 
+@pytest.mark.functional
 def test_update_product():
-
+    """Verifica que se puede actualizar un producto correctamente."""
     payload = {
         "title": "Producto actualizado QA",
         "price": 149.99

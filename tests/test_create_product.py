@@ -1,8 +1,9 @@
 from utils.api_client import post_request
+import pytest
 
-
+@pytest.mark.functional
 def test_create_product():
-
+    """Verifica que se puede crear un producto correctamente."""
     payload = {
         "title": "Producto de prueba QA",
         "price": 99.99

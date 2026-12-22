@@ -1,8 +1,10 @@
 from utils.api_client import patch_request
+import pytest
 
 
+@pytest.mark.functional
 def test_patch_product():
-
+    """Verifica que se puede modificar un producto correctamente mediante PATCH."""
     payload = {
         "title": "Producto modificado mediante PATCH"
     }
